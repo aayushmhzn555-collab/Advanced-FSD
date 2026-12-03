@@ -1,17 +1,15 @@
+<?php
 
-protected $fillable = [
-    'name',
-    'description',
-    'duration',
-    'fee',
-    'difficulty',
-    'is_active',
-];
+namespace App\Models;
 
-protected function casts(): array
+use Illuminate\Database\Eloquent\Model;
+
+class Course extends Model
 {
-    return [
-        'is_active' => 'boolean',
-        'fee' => 'decimal:2',
+    protected $fillable = [
+        'title',
+        'code',
+        'description',
+        'duration_weeks'
     ];
 }
