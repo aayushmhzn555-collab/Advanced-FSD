@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,20 +8,17 @@
 
     <title>Training Institute</title>
 
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-    >
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="bg-light">
+<body class="flex min-h-screen flex-col bg-gray-50 text-gray-900">
 
     <x-navbar />
 
-    <main class="container mt-4">
+    <main class="mx-auto w-full max-w-5xl flex-1 px-4 py-6 md:px-6 md:py-8">
 
         @if(session('success'))
-            <div class="alert alert-success">
+            <div class="mb-6 rounded-lg border border-green-200 bg-green-50 px-4 py-3 text-sm text-green-800">
                 {{ session('success') }}
             </div>
         @endif
@@ -30,8 +26,6 @@
         {{ $slot }}
 
     </main>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
